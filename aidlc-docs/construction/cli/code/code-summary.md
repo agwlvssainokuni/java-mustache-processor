@@ -3,7 +3,7 @@
 `cli-code-generation-plan.md`（全10ステップ）に基づき生成した成果物のサマリー。
 
 ## プロジェクト構成
-- `cli/build.gradle.kts`（`application`プラグイン、Gradle Shadow plugin `com.gradleup.shadow:9.6.0`、OWASP Dependency-Check、Jackson、SLF4J）
+- `cli/build.gradle.kts`（`application`プラグイン、Gradle Shadow plugin `com.gradleup.shadow:9.6.1`、OWASP Dependency-Check、Jackson、SLF4J）
 - `cli/dependency-check-suppressions.xml`（`core`と同様の空の抑制ファイル）
 - `.gitignore`に`cli/dependency-check-data/`を追記
 

@@ -1,7 +1,7 @@
 plugins {
     application
     id("com.gradleup.shadow") version "9.6.1"
-    id("org.owasp.dependencycheck") version "13.0.0"
+    id("org.owasp.dependencycheck") version "13.1.0"
 }
 
 dependencies {
@@ -10,8 +10,8 @@ dependencies {
     // cliはライブラリではなくエンドユーザー向け実行可能ツールのため、coreと異なりSLF4Jバインディングを
     // 自身のfat jarに同梱する（呼び出し側にバインディング選定を委ねる必要が無いため）
     implementation("org.slf4j:slf4j-simple:2.0.20")
-    implementation("com.fasterxml.jackson.core:jackson-databind:2.23.0")
-    implementation("com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:2.23.0")
+    implementation("com.fasterxml.jackson.core:jackson-databind:2.23.1")
+    implementation("com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:2.23.1")
 
     testImplementation(platform("org.junit:junit-bom:5.14.5"))
     testImplementation("org.junit.jupiter:junit-jupiter")

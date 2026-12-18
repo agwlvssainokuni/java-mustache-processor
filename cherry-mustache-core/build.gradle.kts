@@ -1,6 +1,6 @@
 plugins {
     `java-library`
-    id("org.owasp.dependencycheck") version "13.0.0"
+    id("org.owasp.dependencycheck") version "13.1.0"
 }
 
 dependencies {

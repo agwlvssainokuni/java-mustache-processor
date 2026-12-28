@@ -26,8 +26,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 
 /**
- * BR-1（HTMLエスケープ）に関するProperty-Based Test（PBT-03: Invariant）。
- * functional-design/business-logic-model.md 4節「Testable Properties」参照。
+ * HTMLエスケープに関するProperty-Based Test（Invariant）。
  * 本番の{@code HtmlEscaper}とは独立に実装した参照エスケーパーをOracleとして使用する。
  */
 class EscapingPropertyTest {

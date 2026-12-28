@@ -26,7 +26,7 @@ import static org.junit.jupiter.api.Assertions.assertInstanceOf;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
 /**
- * Unit1(core) Functional Design の業務ルール（BR-1〜BR-11）を検証する例示ベーステスト。
+ * テンプレートのレンダリング仕様を検証する例示ベーステスト。
  */
 class TemplateRenderingTest {
 

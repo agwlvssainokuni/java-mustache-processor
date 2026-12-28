@@ -24,7 +24,7 @@ import java.io.Writer;
 
 /**
  * ASTルートノードからレンダリングを駆動するエントリポイント。
- * 内部的には{@code root.render(...)}を呼び出す（component-methods.md）。
+ * 内部的には{@code root.render(...)}を呼び出す。
  */
 public final class Renderer {
 

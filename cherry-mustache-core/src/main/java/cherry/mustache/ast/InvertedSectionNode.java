@@ -25,7 +25,7 @@ import java.util.List;
 
 /**
  * 否定セクション（{@code {{^key}}...{{/key}}}）を表すノード。値がfalsyの場合のみ描画する。
- * Lambdaは常にtruthy扱いとし、否定セクションとしては何も出力しない（BR-2.4節）。
+ * Lambdaは常にtruthy扱いとし、否定セクションとしては何も出力しない。
  */
 public final class InvertedSectionNode extends Node {
 

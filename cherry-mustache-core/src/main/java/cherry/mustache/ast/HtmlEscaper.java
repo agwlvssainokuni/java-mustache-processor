@@ -16,7 +16,7 @@
 package cherry.mustache.ast;
 
 /**
- * BR-1で確定した4文字（{@code & < > "}）のみを対象とするHTMLエスケープ処理。
+ * 4文字（{@code & < > "}）のみを対象とするHTMLエスケープ処理。
  */
 final class HtmlEscaper {
 

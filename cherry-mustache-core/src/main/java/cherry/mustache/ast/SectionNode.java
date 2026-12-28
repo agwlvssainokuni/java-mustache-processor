@@ -28,7 +28,7 @@ import java.util.List;
 
 /**
  * セクション（{@code {{#key}}...{{/key}}}）を表すノード。
- * 真偽判定・リスト展開・Lambda呼び出しに応じて条件付き／繰り返しレンダリングを行う（BR-3）。
+ * 真偽判定・リスト展開・Lambda呼び出しに応じて条件付き／繰り返しレンダリングを行う。
  */
 public final class SectionNode extends Node {
 

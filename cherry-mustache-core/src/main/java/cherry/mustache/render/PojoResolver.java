@@ -25,8 +25,8 @@ import java.lang.reflect.Method;
 import java.lang.reflect.Modifier;
 
 /**
- * BR-7で確定したPOJOプロパティ解決順序（getter → Recordアクセサ → publicフィールド）を実装する。
- * アクセサ呼び出し自体が例外を送出した場合は{@link MustacheRenderException}にラップする（BR-8）。
+ * POJOプロパティ解決順序（getter → Recordアクセサ → publicフィールド）を実装する。
+ * アクセサ呼び出し自体が例外を送出した場合は{@link MustacheRenderException}にラップする。
  */
 final class PojoResolver {
 

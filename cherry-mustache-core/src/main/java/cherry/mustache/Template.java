@@ -27,8 +27,8 @@ import java.io.Writer;
 
 /**
  * コンパイル済みのMustacheテンプレート。内部にコンパイル済みAST（{@link Node}ツリー）を保持し、
- * 複数回の{@code render}呼び出しで再パースを行わず再利用できる（NFR-1）。
- * イミュータブルな{@link Context}に基づくため、同一インスタンスへの並行{@code render()}呼び出しに対して安全（NFR-REL-1）。
+ * 複数回の{@code render}呼び出しで再パースを行わず再利用できる。
+ * イミュータブルな{@link Context}に基づくため、同一インスタンスへの並行{@code render()}呼び出しに対して安全。
  */
 public final class Template {
 

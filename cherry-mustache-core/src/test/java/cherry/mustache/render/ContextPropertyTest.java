@@ -25,7 +25,7 @@ import java.util.Map;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 /**
- * BR-6（ドット表記の解決）に関するProperty-Based Test（PBT-05: Oracle）。
+ * ドット表記の解決に関するProperty-Based Test（Oracle）。
  * 深さ2のドット表記の解決結果が、手動でMap.getを2回辿った結果と常に一致することを検証する。
  */
 class ContextPropertyTest {

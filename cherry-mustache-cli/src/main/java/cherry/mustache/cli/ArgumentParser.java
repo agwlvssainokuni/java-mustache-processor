@@ -35,7 +35,7 @@ public class ArgumentParser {
     public CliArguments parse(String[] args) {
         for (String arg : args) {
             if (arg.equals("--help") || arg.equals("-h")) {
-                // BR-7: --helpが指定された場合、他の引数の妥当性検証は一切行わない
+                // --helpが指定された場合、他の引数の妥当性検証は一切行わない
                 return new CliArguments(List.of(), null, null, null, null, true);
             }
         }

@@ -36,7 +36,7 @@ import java.util.List;
 import java.util.Set;
 
 /**
- * テンプレート文字列をASTに変換するパーサー（business-logic-model.md 1節）。
+ * テンプレート文字列をASTに変換するパーサー。
  * タグスキャン・スタンドアロン行の空白除去・スタックベースのツリー構築を1回のパースパスで行う。
  */
 public final class Parser {

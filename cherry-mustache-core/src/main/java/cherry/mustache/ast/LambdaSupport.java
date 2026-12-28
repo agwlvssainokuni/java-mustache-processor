@@ -24,7 +24,7 @@ import java.io.UncheckedIOException;
 
 /**
  * Lambdaの戻り値を、呼び出し元タグの開始/終了デリミタで再パースし、
- * 現在のContextで再レンダリングして文字列化する共通処理（BR-2.4節）。
+ * 現在のContextで再レンダリングして文字列化する共通処理。
  */
 final class LambdaSupport {
 

@@ -42,8 +42,8 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 
 /**
- * 公式Mustache specテストスイート（BR-2のスコープ: comments/delimiters/interpolation/inverted/partials/sections/~lambdas）を
- * JUnit5の動的テスト（{@code @TestFactory}）として実行する。Testable Properties「Oracle」（PBT-05）に相当する。
+ * 公式Mustache specテストスイート（対象: comments/delimiters/interpolation/inverted/partials/sections/~lambdas）を
+ * JUnit5の動的テスト（{@code @TestFactory}）として実行する。公式specをOracleとして用いる。
  * {@code ~lambdas.yml}のRuby等のコード定義（{@code !code}タグ）は実行できないため、テスト名をキーとして
  * 同等の挙動を持つJava {@link Lambda}実装に手動でマッピングする。
  */

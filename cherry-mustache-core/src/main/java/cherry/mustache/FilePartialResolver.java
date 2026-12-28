@@ -25,7 +25,7 @@ import java.nio.file.Path;
 
 /**
  * 指定した基準ディレクトリ配下から、パーシャル名+{@code .mustache}拡張子でファイルを探索する{@link PartialResolver}実装。
- * 基準ディレクトリ外を指すパーシャル名は未解決（{@code null}）として扱う（NFR-SEC-1、パストラバーサル対策）。
+ * 基準ディレクトリ外を指すパーシャル名は未解決（{@code null}）として扱う（パストラバーサル対策）。
  */
 public final class FilePartialResolver implements PartialResolver {
 

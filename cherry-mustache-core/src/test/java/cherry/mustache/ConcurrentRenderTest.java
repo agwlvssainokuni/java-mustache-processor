@@ -31,8 +31,8 @@ import java.util.stream.IntStream;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 /**
- * NFR-REL-1（同一{@link Template}インスタンスへの並行{@code render()}呼び出しの一貫性）を検証する。
- * {@link cherry.mustache.render.Context}のイミュータブル設計（BR-10）が、共有された単一の
+ * 同一{@link Template}インスタンスへの並行{@code render()}呼び出しの一貫性を検証する。
+ * {@link cherry.mustache.render.Context}のイミュータブル設計が、共有された単一の
  * コンパイル済み{@link Template}インスタンスに対する並行アクセス下でも安全であることを確認する。
  */
 class ConcurrentRenderTest {

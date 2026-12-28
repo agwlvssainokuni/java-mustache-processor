@@ -25,9 +25,8 @@ import java.util.Map;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 /**
- * BR-9（パーシャル循環参照検出の裏側にある非循環参照の独立性）、
- * BR-11（デリミタ変更のスコープ）に関するProperty-Based Test（PBT-05: Oracle）。
- * functional-design/business-logic-model.md 4節「Testable Properties」参照。
+ * パーシャル循環参照検出の裏側にある非循環参照の独立性、
+ * およびデリミタ変更のスコープに関するProperty-Based Test（Oracle）。
  */
 class TemplateEquivalencePropertyTest {
 

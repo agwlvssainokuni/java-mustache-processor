@@ -19,7 +19,7 @@ import java.lang.reflect.Array;
 import java.util.Collection;
 
 /**
- * BR-3で確定した真偽判定ルール。{@code null}/{@code false}/空のList・配列のみがfalsy。
+ * 真偽判定ルール。{@code null}/{@code false}/空のList・配列のみがfalsy。
  * 空文字列・数値0はtruthyとして扱う。
  */
 final class Truthiness {

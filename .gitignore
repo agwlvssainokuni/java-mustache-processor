@@ -36,3 +36,5 @@ cli/dependency-check-data/
 # jqwik（Property-Based Testing）の再現用データベース
 .jqwik-database
 
+# IntelliJ IDEA
+.idea/

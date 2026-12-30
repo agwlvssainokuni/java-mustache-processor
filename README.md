@@ -5,7 +5,9 @@
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 ![Java 25](https://img.shields.io/badge/Java-25-blue.svg)
 
-公式[Mustache仕様](https://github.com/mustache/spec)にフル準拠したJava向けテンプレートエンジン（ライブラリ）と、それを利用するCLIツールです。
+公式[Mustache仕様](https://github.com/mustache/spec)に対応したJava向けテンプレートエンジン（ライブラリ）と、それを利用するCLIツールです。
+
+仕様の必須機能すべてと、オプション機能のうちラムダ（`~lambdas`）に対応しています。テンプレート継承（`~inheritance`）と動的パーシャル名（`~dynamic-names`）には対応していません。
 
 - `core`: テンプレートエンジン本体（ライブラリ）。パッケージ: `cherry.mustache`
 - `cli`: コマンドラインからMustacheエンジンを利用するCLIツール。パッケージ: `cherry.mustache.cli`

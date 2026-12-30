@@ -1,21 +1,21 @@
 plugins {
     application
-    id("com.gradleup.shadow") version "9.6.1"
-    id("org.owasp.dependencycheck") version "13.1.0"
+    alias(libs.plugins.shadow)
+    alias(libs.plugins.dependencycheck)
 }
 
 dependencies {
     implementation(project(":cherry-mustache-core"))
-    implementation("org.slf4j:slf4j-api:2.0.20")
+    implementation(libs.slf4j.api)
     // cliはライブラリではなくエンドユーザー向け実行可能ツールのため、coreと異なりSLF4Jバインディングを
     // 自身のfat jarに同梱する（呼び出し側にバインディング選定を委ねる必要が無いため）
-    implementation("org.slf4j:slf4j-simple:2.0.20")
-    implementation("com.fasterxml.jackson.core:jackson-databind:2.23.1")
-    implementation("com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:2.23.1")
+    implementation(libs.slf4j.simple)
+    implementation(libs.jackson.databind)
+    implementation(libs.jackson.dataformat.yaml)
 
-    testImplementation(platform("org.junit:junit-bom:5.14.5"))
-    testImplementation("org.junit.jupiter:junit-jupiter")
-    testRuntimeOnly("org.junit.platform:junit-platform-launcher")
+    testImplementation(platform(libs.junit.bom))
+    testImplementation(libs.junit.jupiter)
+    testRuntimeOnly(libs.junit.platform.launcher)
 }
 
 application {

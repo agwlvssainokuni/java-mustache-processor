@@ -1,17 +1,17 @@
 plugins {
     `java-library`
-    id("org.owasp.dependencycheck") version "13.1.0"
+    alias(libs.plugins.dependencycheck)
 }
 
 dependencies {
-    implementation("org.slf4j:slf4j-api:2.0.20")
+    implementation(libs.slf4j.api)
 
-    testImplementation(platform("org.junit:junit-bom:5.14.5"))
-    testImplementation("org.junit.jupiter:junit-jupiter")
-    testImplementation("net.jqwik:jqwik:1.10.2")
-    testImplementation("org.yaml:snakeyaml:2.7")
-    testRuntimeOnly("org.junit.platform:junit-platform-launcher")
-    testRuntimeOnly("org.slf4j:slf4j-simple:2.0.20")
+    testImplementation(platform(libs.junit.bom))
+    testImplementation(libs.junit.jupiter)
+    testImplementation(libs.jqwik)
+    testImplementation(libs.snakeyaml)
+    testRuntimeOnly(libs.junit.platform.launcher)
+    testRuntimeOnly(libs.slf4j.simple)
 }
 
 dependencyCheck {

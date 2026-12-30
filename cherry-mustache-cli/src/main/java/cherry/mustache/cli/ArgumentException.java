@@ -15,11 +15,21 @@
  */
 package cherry.mustache.cli;
 
+import java.io.Serial;
+
 /**
  * コマンドライン引数が不正であることを表す例外。
  */
 public class ArgumentException extends RuntimeException {
 
+    @Serial
+    private static final long serialVersionUID = 1L;
+
+    /**
+     * エラーメッセージを指定して例外を生成する。
+     *
+     * @param message エラーメッセージ
+     */
     public ArgumentException(String message) {
         super(message);
     }

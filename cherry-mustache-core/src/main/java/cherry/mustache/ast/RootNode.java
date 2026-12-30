@@ -29,6 +29,11 @@ public final class RootNode extends Node {
 
     private final List<Node> children;
 
+    /**
+     * ルートノードを生成する。
+     *
+     * @param children テンプレート直下の子ノード
+     */
     public RootNode(List<Node> children) {
         this.children = children;
     }

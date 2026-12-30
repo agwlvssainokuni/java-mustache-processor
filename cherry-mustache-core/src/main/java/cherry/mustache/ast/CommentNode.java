@@ -27,6 +27,11 @@ public final class CommentNode extends Node {
 
     private final String text;
 
+    /**
+     * コメントノードを生成する。
+     *
+     * @param text コメントの内容
+     */
     public CommentNode(String text) {
         this.text = text;
     }

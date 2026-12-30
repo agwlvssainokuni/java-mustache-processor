@@ -25,6 +25,20 @@ import java.nio.file.Files;
  */
 public class OutputWriter {
 
+    /**
+     * 出力ライターを生成する。
+     */
+    public OutputWriter() {
+    }
+
+    /**
+     * レンダリング結果を書き込む。出力先は{@code --output}の指定があればそのファイル、無ければ標準出力とする。
+     *
+     * @param content 書き込む内容
+     * @param args    コマンドライン引数の解析結果
+     * @param stdout  標準出力
+     * @throws IOException ファイルへの書き込みに失敗した場合
+     */
     public void write(String content, CliArguments args, PrintStream stdout) throws IOException {
         if (args.outputPath() != null) {
             Files.writeString(args.outputPath(), content, StandardCharsets.UTF_8);

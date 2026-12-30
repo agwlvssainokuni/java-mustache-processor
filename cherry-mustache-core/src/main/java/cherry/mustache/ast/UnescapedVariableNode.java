@@ -32,6 +32,11 @@ public final class UnescapedVariableNode extends Node {
 
     private final String key;
 
+    /**
+     * エスケープ無し変数ノードを生成する。
+     *
+     * @param key 解決対象のキー（ドット表記可）
+     */
     public UnescapedVariableNode(String key) {
         this.key = key;
     }

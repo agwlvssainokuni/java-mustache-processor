@@ -35,6 +35,21 @@ public class DataLoader {
     private static final ObjectMapper JSON_MAPPER = new ObjectMapper();
     private static final ObjectMapper YAML_MAPPER = new YAMLMapper();
 
+    /**
+     * データローダーを生成する。
+     */
+    public DataLoader() {
+    }
+
+    /**
+     * 入力データを読み込む。形式は{@code --format}の値、または入力ファイルの拡張子から決定する。
+     *
+     * @param args  コマンドライン引数の解析結果
+     * @param stdin 標準入力
+     * @return 読み込んだデータ
+     * @throws IOException       読み込みまたはデータの解析に失敗した場合
+     * @throws ArgumentException データ形式を決定できない場合
+     */
     public Map<String, Object> load(CliArguments args, InputStream stdin) throws IOException {
         boolean useStdin = args.dataArg() == null || args.dataArg().equals("-");
         ObjectMapper mapper = resolveFormat(args, useStdin).equals("yaml") ? YAML_MAPPER : JSON_MAPPER;

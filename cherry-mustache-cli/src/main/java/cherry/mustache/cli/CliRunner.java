@@ -65,6 +65,21 @@ public class CliRunner {
     private final DataLoader dataLoader = new DataLoader();
     private final OutputWriter outputWriter = new OutputWriter();
 
+    /**
+     * CLIランナーを生成する。
+     */
+    public CliRunner() {
+    }
+
+    /**
+     * CLIの一連の処理を実行する。
+     *
+     * @param args コマンドライン引数
+     * @param in   標準入力
+     * @param out  標準出力
+     * @param err  標準エラー出力
+     * @return 処理結果に対応する終了コード
+     */
     public ExitCode run(String[] args, InputStream in, PrintStream out, PrintStream err) {
         try {
             CliArguments cliArguments = argumentParser.parse(args);

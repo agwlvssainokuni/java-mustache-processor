@@ -31,10 +31,19 @@ public final class Renderer {
     private final Parser parser = new Parser();
 
     /**
+     * レンダラーを生成する。
+     */
+    public Renderer() {
+    }
+
+    /**
+     * ASTルートノードをレンダリングし、結果を{@code out}に書き込む。
+     *
      * @param root            ASTルートノード
      * @param context         初期データコンテキスト
      * @param partialResolver パーシャル解決に使うリゾルバー
      * @param out             出力先
+     * @throws IOException {@code out}への書き込みに失敗した場合
      */
     public void render(Node root, Context context, PartialResolver partialResolver, Writer out) throws IOException {
         RenderSession session = new RenderSession(partialResolver,

@@ -15,12 +15,19 @@
  */
 package cherry.mustache;
 
+import java.io.Serial;
+
 /**
  * Mustacheテンプレート処理中に発生するすべてのエラーの共通基底例外。
  */
 public class MustacheException extends RuntimeException {
 
+    @Serial
+    private static final long serialVersionUID = 1L;
+
     /**
+     * エラーメッセージを指定して例外を生成する。
+     *
      * @param message エラーメッセージ
      */
     public MustacheException(String message) {
@@ -28,6 +35,8 @@ public class MustacheException extends RuntimeException {
     }
 
     /**
+     * エラーメッセージと根本原因を指定して例外を生成する。
+     *
      * @param message エラーメッセージ
      * @param cause   根本原因
      */

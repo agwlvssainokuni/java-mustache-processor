@@ -22,6 +22,8 @@ package cherry.mustache;
 public interface Lambda {
 
     /**
+     * タグの内容を受け取り、置換後の文字列を返す。
+     *
      * @param text 変数タグ由来の呼び出しでは空文字列、セクションタグ由来の呼び出しではセクション内の生テンプレート文字列
      * @return 置換後の文字列（Mustacheテンプレートとして再解釈される）
      */

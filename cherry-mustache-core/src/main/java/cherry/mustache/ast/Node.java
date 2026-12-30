@@ -28,11 +28,18 @@ import java.io.Writer;
 public abstract class Node {
 
     /**
+     * サブクラスから呼び出されるコンストラクタ。
+     */
+    protected Node() {
+    }
+
+    /**
      * 自身をレンダリングし{@code out}に書き込む。
      *
      * @param context 現在のデータコンテキスト
      * @param session パーシャル解決・ラムダ再パース・循環参照検出を提供するレンダリングセッション
      * @param out     出力先
+     * @throws IOException {@code out}への書き込みに失敗した場合
      */
     public abstract void render(Context context, RenderSession session, Writer out) throws IOException;
 }

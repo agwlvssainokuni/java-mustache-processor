@@ -32,6 +32,19 @@ public class ArgumentParser {
 
     private static final String STDIN_MARKER = "-";
 
+    /**
+     * 引数パーサーを生成する。
+     */
+    public ArgumentParser() {
+    }
+
+    /**
+     * コマンドライン引数を解析する。
+     *
+     * @param args コマンドライン引数
+     * @return 解析結果
+     * @throws ArgumentException 引数が不正な場合
+     */
     public CliArguments parse(String[] args) {
         for (String arg : args) {
             if (arg.equals("--help") || arg.equals("-h")) {

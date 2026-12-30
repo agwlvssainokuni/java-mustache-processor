@@ -15,16 +15,25 @@
  */
 package cherry.mustache;
 
+import java.io.Serial;
+
 /**
  * テンプレートの構文解析（パース）中に検出されたエラーを表す例外。
  * タグの対応不整合、未終了タグ、不正なデリミタ指定等で送出される。
  */
 public class MustacheParseException extends MustacheException {
 
+    @Serial
+    private static final long serialVersionUID = 1L;
+
+    /** エラー発生位置の行番号（1始まり）。 */
     private final int line;
+    /** エラー発生位置の列番号（1始まり）。 */
     private final int column;
 
     /**
+     * エラーメッセージと発生位置を指定して例外を生成する。
+     *
      * @param message エラーメッセージ
      * @param line    エラー発生位置の行番号（1始まり）
      * @param column  エラー発生位置の列番号（1始まり）
@@ -36,6 +45,8 @@ public class MustacheParseException extends MustacheException {
     }
 
     /**
+     * エラーメッセージ・発生位置・根本原因を指定して例外を生成する。
+     *
      * @param message エラーメッセージ
      * @param line    エラー発生位置の行番号（1始まり）
      * @param column  エラー発生位置の列番号（1始まり）
@@ -48,6 +59,8 @@ public class MustacheParseException extends MustacheException {
     }
 
     /**
+     * エラー発生位置の行番号を返す。
+     *
      * @return エラー発生位置の行番号（1始まり）
      */
     public int getLine() {
@@ -55,6 +68,8 @@ public class MustacheParseException extends MustacheException {
     }
 
     /**
+     * エラー発生位置の列番号を返す。
+     *
      * @return エラー発生位置の列番号（1始まり）
      */
     public int getColumn() {

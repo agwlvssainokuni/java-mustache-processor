@@ -35,6 +35,8 @@ public final class Mustache {
     }
 
     /**
+     * テンプレート文字列をコンパイルする。
+     *
      * @param template テンプレート文字列
      * @return コンパイル済みの{@link Template}（パーシャルリゾルバーは空のデフォルト実装）
      */
@@ -43,6 +45,8 @@ public final class Mustache {
     }
 
     /**
+     * パーシャルリゾルバーを指定して、テンプレート文字列をコンパイルする。
+     *
      * @param template        テンプレート文字列
      * @param partialResolver パーシャル解決に使う{@link PartialResolver}
      * @return コンパイル済みの{@link Template}
@@ -53,6 +57,8 @@ public final class Mustache {
     }
 
     /**
+     * {@link Reader}からテンプレート文字列をすべて読み込み、コンパイルする。
+     *
      * @param reader          テンプレート文字列を読み込む{@link Reader}
      * @param partialResolver パーシャル解決に使う{@link PartialResolver}
      * @return コンパイル済みの{@link Template}

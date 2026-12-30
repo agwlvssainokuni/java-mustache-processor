@@ -38,20 +38,41 @@ public final class RenderSession {
     private final Reparser reparser;
     private int partialDepth = 0;
 
+    /**
+     * レンダリングセッションを生成する。
+     *
+     * @param partialResolver パーシャル解決に使うリゾルバー
+     * @param reparser        Lambdaの戻り値やパーシャル本文の再パースに使うコールバック
+     */
     public RenderSession(PartialResolver partialResolver, Reparser reparser) {
         this.partialResolver = partialResolver;
         this.reparser = reparser;
     }
 
+    /**
+     * このセッションのパーシャルリゾルバーを返す。
+     *
+     * @return パーシャル解決に使うリゾルバー
+     */
     public PartialResolver partialResolver() {
         return partialResolver;
     }
 
+    /**
+     * テンプレート文字列を指定したデリミタで再パースする。
+     *
+     * @param template       再パース対象のテンプレート文字列
+     * @param openDelimiter  再パース開始時点で有効な開始デリミタ
+     * @param closeDelimiter 再パース開始時点で有効な終了デリミタ
+     * @return 再パース結果のASTルートノード
+     */
     public Node reparse(String template, String openDelimiter, String closeDelimiter) {
         return reparser.reparse(template, openDelimiter, closeDelimiter);
     }
 
     /**
+     * パーシャルの解決を開始し、ネスト深さを1つ増やす。
+     *
      * @param partialName 解決を開始するパーシャル名
      * @return ネスト深さの上限に達しておらず解決を開始できた場合は{@code true}
      */
@@ -63,6 +84,11 @@ public final class RenderSession {
         return true;
     }
 
+    /**
+     * パーシャルの解決を終了し、ネスト深さを1つ減らす。
+     *
+     * @param partialName 解決を終了するパーシャル名
+     */
     public void endPartial(String partialName) {
         partialDepth--;
     }

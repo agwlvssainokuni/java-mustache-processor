@@ -38,6 +38,15 @@ public final class SectionNode extends Node {
     private final String openDelimiter;
     private final String closeDelimiter;
 
+    /**
+     * セクションノードを生成する。
+     *
+     * @param key            解決対象のキー（ドット表記可）
+     * @param children       セクション内の子ノード
+     * @param rawText        セクション内の生テンプレート文字列（Lambdaに渡す）
+     * @param openDelimiter  Lambdaの戻り値の再パースに使う開始デリミタ
+     * @param closeDelimiter Lambdaの戻り値の再パースに使う終了デリミタ
+     */
     public SectionNode(String key, List<Node> children, String rawText, String openDelimiter, String closeDelimiter) {
         this.key = key;
         this.children = children;

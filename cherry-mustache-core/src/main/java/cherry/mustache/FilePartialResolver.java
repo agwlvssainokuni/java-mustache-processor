@@ -34,6 +34,8 @@ public final class FilePartialResolver implements PartialResolver {
     private final Path baseDir;
 
     /**
+     * 基準ディレクトリを指定してリゾルバーを生成する。
+     *
      * @param baseDir パーシャルファイルを探索する基準ディレクトリ
      */
     public FilePartialResolver(Path baseDir) {

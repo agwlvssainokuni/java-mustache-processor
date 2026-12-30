@@ -19,10 +19,15 @@ package cherry.mustache.cli;
  * CLIプロセスの終了コード。
  */
 public enum ExitCode {
+    /** 正常終了。 */
     SUCCESS(0),
+    /** コマンドライン引数の不正。 */
     ARGUMENT_ERROR(1),
+    /** 入力データまたはテンプレートの構文エラー。 */
     PARSE_ERROR(2),
+    /** レンダリング中のエラー、または予期しないエラー。 */
     RENDER_ERROR(3),
+    /** ファイル等の入出力エラー。 */
     IO_ERROR(4);
 
     private final int codeValue;
@@ -31,6 +36,11 @@ public enum ExitCode {
         this.codeValue = codeValue;
     }
 
+    /**
+     * プロセスの終了コードとして使う数値を返す。
+     *
+     * @return 終了コードの数値
+     */
     public int code() {
         return codeValue;
     }

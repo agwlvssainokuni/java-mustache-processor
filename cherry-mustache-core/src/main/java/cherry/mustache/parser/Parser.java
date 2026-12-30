@@ -87,6 +87,14 @@ public final class Parser {
     }
 
     /**
+     * パーサーを生成する。
+     */
+    public Parser() {
+    }
+
+    /**
+     * デフォルトデリミタでテンプレート文字列をパースする。
+     *
      * @param template テンプレート文字列（デフォルトデリミタ{@code {{ }}}で開始する）
      * @return ASTルートノード
      */
@@ -95,6 +103,8 @@ public final class Parser {
     }
 
     /**
+     * 開始時点のデリミタを指定して、テンプレート文字列をパースする。
+     *
      * @param template       テンプレート文字列
      * @param openDelimiter  パース開始時点の開始デリミタ
      * @param closeDelimiter パース開始時点の終了デリミタ

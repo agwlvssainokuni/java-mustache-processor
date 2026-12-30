@@ -15,6 +15,8 @@
  */
 package cherry.mustache;
 
+import java.io.Serial;
+
 /**
  * テンプレートのレンダリング中に検出されたエラーを表す例外。
  * パーシャルの循環参照、POJOプロパティアクセス時の例外、パーシャルファイルの
@@ -22,9 +24,15 @@ package cherry.mustache;
  */
 public class MustacheRenderException extends MustacheException {
 
+    @Serial
+    private static final long serialVersionUID = 1L;
+
+    /** 関連するタグ名・パーシャル名（無ければ{@code null}）。 */
     private final String key;
 
     /**
+     * エラーメッセージと関連するキーを指定して例外を生成する。
+     *
      * @param message エラーメッセージ
      * @param key     関連するタグ名・パーシャル名（無ければ{@code null}）
      */
@@ -34,6 +42,8 @@ public class MustacheRenderException extends MustacheException {
     }
 
     /**
+     * エラーメッセージ・関連するキー・根本原因を指定して例外を生成する。
+     *
      * @param message エラーメッセージ
      * @param key     関連するタグ名・パーシャル名（無ければ{@code null}）
      * @param cause   根本原因
@@ -44,6 +54,8 @@ public class MustacheRenderException extends MustacheException {
     }
 
     /**
+     * エラーに関連するタグ名・パーシャル名を返す。
+     *
      * @return 関連するタグ名・パーシャル名（無ければ{@code null}）
      */
     public String getKey() {

@@ -44,6 +44,8 @@ public final class Template {
     }
 
     /**
+     * コンパイル時に指定したパーシャルリゾルバーでレンダリングし、結果を文字列で返す。
+     *
      * @param data レンダリング対象データ（{@code Map}またはPOJO）
      * @return レンダリング結果の文字列
      */
@@ -52,6 +54,8 @@ public final class Template {
     }
 
     /**
+     * コンパイル時に指定したパーシャルリゾルバーでレンダリングし、結果を{@code out}に書き込む。
+     *
      * @param data レンダリング対象データ（{@code Map}またはPOJO）
      * @param out  レンダリング結果の書き込み先
      */
@@ -60,6 +64,8 @@ public final class Template {
     }
 
     /**
+     * 指定したパーシャルリゾルバーでレンダリングし、結果を文字列で返す。
+     *
      * @param data            レンダリング対象データ（{@code Map}またはPOJO）
      * @param partialResolver コンパイル時のものを上書きするパーシャルリゾルバー
      * @return レンダリング結果の文字列

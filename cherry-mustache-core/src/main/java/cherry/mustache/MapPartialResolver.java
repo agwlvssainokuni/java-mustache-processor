@@ -25,6 +25,8 @@ public final class MapPartialResolver implements PartialResolver {
     private final Map<String, String> partials;
 
     /**
+     * 対応表を指定してリゾルバーを生成する。
+     *
      * @param partials パーシャル名からテンプレート文字列への対応表
      */
     public MapPartialResolver(Map<String, String> partials) {

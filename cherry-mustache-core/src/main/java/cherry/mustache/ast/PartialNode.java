@@ -38,6 +38,12 @@ public final class PartialNode extends Node {
     private final String partialName;
     private final String indent;
 
+    /**
+     * パーシャル参照ノードを生成する。
+     *
+     * @param partialName パーシャル名
+     * @param indent      パーシャルの各行に付与するインデント（無ければ空文字列）
+     */
     public PartialNode(String partialName, String indent) {
         this.partialName = partialName;
         this.indent = indent;

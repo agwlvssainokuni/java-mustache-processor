@@ -23,6 +23,8 @@ package cherry.mustache.ast;
 public interface Reparser {
 
     /**
+     * テンプレート文字列を指定したデリミタで再パースする。
+     *
      * @param template       再パース対象のテンプレート文字列
      * @param openDelimiter  再パース開始時点で有効な開始デリミタ
      * @param closeDelimiter 再パース開始時点で有効な終了デリミタ

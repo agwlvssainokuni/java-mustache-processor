@@ -23,6 +23,11 @@ public final class Main {
     private Main() {
     }
 
+    /**
+     * CLIを実行し、結果に応じた終了コードでプロセスを終了する。
+     *
+     * @param args コマンドライン引数
+     */
     public static void main(String[] args) {
         ExitCode exitCode = new CliRunner().run(args, System.in, System.out, System.err);
         System.exit(exitCode.code());

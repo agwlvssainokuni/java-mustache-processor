@@ -21,6 +21,8 @@ package cherry.mustache;
 public interface PartialResolver {
 
     /**
+     * パーシャル名に対応するテンプレート文字列を解決する。
+     *
      * @param partialName パーシャル名
      * @return パーシャルのテンプレート文字列。解決できない場合は{@code null}
      */

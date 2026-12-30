@@ -32,6 +32,12 @@ public final class InvertedSectionNode extends Node {
     private final String key;
     private final List<Node> children;
 
+    /**
+     * 否定セクションノードを生成する。
+     *
+     * @param key      解決対象のキー（ドット表記可）
+     * @param children セクション内の子ノード
+     */
     public InvertedSectionNode(String key, List<Node> children) {
         this.key = key;
         this.children = children;

@@ -28,6 +28,11 @@ public final class TextNode extends Node {
 
     private final String text;
 
+    /**
+     * テキストノードを生成する。
+     *
+     * @param text 出力するテキスト
+     */
     public TextNode(String text) {
         this.text = text;
     }

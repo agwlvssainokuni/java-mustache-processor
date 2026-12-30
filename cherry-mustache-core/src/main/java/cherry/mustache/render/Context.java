@@ -27,12 +27,20 @@ public final class Context {
     private final Object data;
     private final Context parent;
 
+    /**
+     * データと親を指定してコンテキストを生成する。
+     *
+     * @param data   このスコープのデータ
+     * @param parent 親コンテキスト（最上位の場合は{@code null}）
+     */
     public Context(Object data, Context parent) {
         this.data = data;
         this.parent = parent;
     }
 
     /**
+     * 新しいスコープを積んだ子コンテキストを返す。
+     *
      * @param data 新しいスコープのデータ
      * @return {@code data}を最上位スコープとし、このインスタンスを親とする新しい{@code Context}
      */

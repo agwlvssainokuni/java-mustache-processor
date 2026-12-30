@@ -1,5 +1,10 @@
 # java-mustache-processor
 
+[![CI](https://img.shields.io/github/actions/workflow/status/agwlvssainokuni/java-mustache-processor/build.yml?branch=main&label=CI)](https://github.com/agwlvssainokuni/java-mustache-processor/actions/workflows/build.yml)
+[![Release](https://img.shields.io/github/v/release/agwlvssainokuni/java-mustache-processor)](https://github.com/agwlvssainokuni/java-mustache-processor/releases/latest)
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+![Java 25](https://img.shields.io/badge/Java-25-blue.svg)
+
 公式[Mustache仕様](https://github.com/mustache/spec)にフル準拠したJava向けテンプレートエンジン（ライブラリ）と、それを利用するCLIツールです。
 
 - `core`: テンプレートエンジン本体（ライブラリ）。パッケージ: `cherry.mustache`

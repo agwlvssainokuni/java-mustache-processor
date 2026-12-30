@@ -15,6 +15,9 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7
+        with:
+          # リリースノート生成で前回タグ以降のコミットを参照するため、全履歴とタグを取得する
+          fetch-depth: 0
 
       - name: Set up JDK 25
         uses: actions/setup-java@v6
@@ -39,10 +42,24 @@ jobs:
       - name: Build and test
         run: ./gradlew build
 
+      - name: Generate release notes
+        run: |
+          PREV=$(git describe --tags --abbrev=0 "${GITHUB_REF_NAME}^" 2>/dev/null || true)
+          {
+            echo "## 変更点"
+            echo
+            git log --reverse --no-merges --format='- %s (%h)' "${PREV:+$PREV..}$GITHUB_REF_NAME" \
+              | grep -vE '^- バージョンを.+に更新 \(' || true
+            echo
+          } > "$RUNNER_TEMP/release-notes.md"
+          cat "$RUNNER_TEMP/release-notes.md"
+
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v3
         with:
           files: |
             cherry-mustache-core/build/libs/*.jar
             cherry-mustache-cli/build/libs/*.jar
+          # 本文の後ろに、GitHubが生成する比較リンク（Full Changelog）が続く
+          body_path: ${{ runner.temp }}/release-notes.md
           generate_release_notes: true
